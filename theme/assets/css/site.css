@@ -25,10 +25,10 @@
 }
 
 :root {
-  --paper: #f7f6f1;
-  --ink: #1c2430;
-  --accent: #1f4d3a;
-  --line: rgba(28,36,48,0.18);
+  --paper: #12352e;
+  --ink: #f3f6f2;
+  --accent: #f0b429;
+  --line: rgba(243,246,242,0.28);
   --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
   --serif: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
 }
@@ -38,7 +38,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--sans);
   line-height: 1.45;
 }
 img { max-width: 100%; height: auto; }
@@ -99,15 +99,15 @@ main article h1, .piece h1 {
 
 
 .ledger { padding: 0.7rem 1.4rem 2rem; }
-.ledger h1 { font-weight: 400; font-size: 3.5rem; margin: 0; line-height: 0.9; }
-.ledger header p { font-style: italic; margin: 0.25rem 0 0.7rem; font-size: 1.25rem; }
+.ledger h1 { font-family: var(--sans); font-weight: 500; font-size: 2.8rem; margin: 0; line-height: 0.9; }
+.ledger header p { font-family: var(--sans); margin: 0.25rem 0 0.7rem; font-size: 1.15rem; }
 .ledger .cols { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 1.6rem; }
 .ledger h2 { font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); border-top: 2px solid var(--accent); padding-top: 0.3rem; }
 .ledger ol, .ledger ul { list-style: none; padding: 0; margin: 0; }
 .ledger li { padding: 0.4rem 0; border-bottom: 1px solid var(--line); }
 .ledger a { text-decoration: none; }
-.ledger ol a { display: flex; gap: 0.6rem; align-items: center; font-size: 1.25rem; }
-.ledger img { width: 5rem; height: 3.6rem; object-fit: cover; flex: none; }
+.ledger ol a { display: block; font-size: 1.25rem; }
+.ledger img { width: 100%; height: 11rem; object-fit: cover; display: block; margin-bottom: 0.35rem; }
 .ledger ul span { display: block; font-size: 0.92rem; }
 .ledger .cols section > p a { display: block; }
 .ledger li p { margin: 0.2rem 0 0; }

@@ -1,7 +1,7 @@
 title = "Open Ledger"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/open-ledger"
-release = "v1.0.0"
+release = "v1.1.0"
 order = 8
 tags = ["charity"]
 screenshots = ["screenshots/home.jpg"]
