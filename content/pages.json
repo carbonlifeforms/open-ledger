@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "pages": [
+      {
+        "id": "ask",
+        "values": {
+          "title": "Ask",
+          "slug": "ask",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Write and say what the room is, how many people are in it, and what you have already got."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "We answer when we have read it. If we can help, we say when the books will come."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

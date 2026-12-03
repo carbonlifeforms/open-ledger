@@ -1,0 +1,11 @@
+title = "Open Ledger"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/open-ledger"
+release = "v1.0.0"
+order = 8
+tags = ["charity"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A small education charity. The work, the people doing it, and the news.
+"""

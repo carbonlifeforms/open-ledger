@@ -1,0 +1,38 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $works := .Site.Plugins.works.works }}
+{{ $people := .Site.Plugins.people.people }}
+{{ $posts := .Site.Plugins.posts.posts }}
+<section class="ledger">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  <div class="cols">
+    <section>
+      <h2>The work</h2>
+      <ol>
+        {{ range $works }}
+        <li>
+          <a href="{{ .url }}">
+            {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+            <span>{{ .title }}</span>
+          </a>
+          <p>{{ .summary }}</p>
+        </li>
+        {{ end }}
+      </ol>
+    </section>
+    <section>
+      <h2>People</h2>
+      <ul>
+        {{ range $people }}
+        <li><a href="{{ .url }}">{{ .title }}</a> <span>{{ .role }}</span></li>
+        {{ end }}
+      </ul>
+      <h2>News</h2>
+      {{ range $posts }}
+      <p><a href="{{ .url }}">{{ .title }}</a> {{ .summary }}</p>
+      {{ end }}
+    </section>
+  </div>
+</section>

@@ -1,0 +1,53 @@
+{
+  "collections": {
+    "works": [
+      {
+        "id": "books",
+        "values": {
+          "title": "Exercise books",
+          "slug": "exercise-books",
+          "year": "2026",
+          "band": "Work",
+          "position": "01",
+          "summary": "Plain books, bought by the box and given out full of blank pages.",
+          "image": {
+            "path": "media/3a/3af242526899b131e2ac7cc6e84cd600fba2874eac35205f6091475e8fd006c2.jpg",
+            "alt": "Plain exercise books on a table."
+          },
+          "body": "The books are plain. A name can be written on the cover by the person who uses it.\n\nWe buy them by the box. A room asks, and a box goes.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "shelf",
+        "values": {
+          "title": "The shelf",
+          "slug": "the-shelf",
+          "year": "2026",
+          "band": "Work",
+          "position": "02",
+          "summary": "What is waiting to go out.",
+          "image": {
+            "path": "media/90/907c8080353d8059441643f100c898d33e21a4a77150117f434c093907c3bf32.jpg",
+            "alt": "A shelf of clothbound books."
+          },
+          "body": "The shelf is the stock. If it is empty, the next box has not arrived.\n\nWe do not sell them.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "rooms",
+        "values": {
+          "title": "The rooms",
+          "slug": "the-rooms",
+          "year": "2026",
+          "band": "Work",
+          "position": "03",
+          "summary": "A room that teaches, and has asked.",
+          "body": "A room writes and says what it needs. We answer with a number of books and a day.\n\nWe are small. A room that needs a library is a different kind of help.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

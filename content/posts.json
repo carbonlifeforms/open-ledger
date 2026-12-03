@@ -1,0 +1,18 @@
+{
+  "collections": {
+    "posts": [
+      {
+        "id": "box",
+        "values": {
+          "title": "A box went out",
+          "slug": "a-box-went-out",
+          "published_at": "2026-12-02T10:00:00Z",
+          "section": "News",
+          "summary": "Forty books, to a room that had run out in November.",
+          "body": "Forty books left on Tuesday. The room had run out in November and had been sharing.\n\nThe next box is ordered. It is the same plain book.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "collections": {
+    "people": [
+      {
+        "id": "helen",
+        "values": {
+          "title": "Helen Parr",
+          "slug": "helen",
+          "role": "The books",
+          "position": "01",
+          "summary": "Keeps the ledger, and the shelf of exercise books.",
+          "image": {
+            "path": "media/4f/4f24f342663fcf023297be2cdda65cf475c1de43c39c1867eb0e9357f6c0262a.svg",
+            "alt": "A drawn portrait of Helen Parr."
+          },
+          "status": "published"
+        }
+      },
+      {
+        "id": "jon",
+        "values": {
+          "title": "Jon Reeve",
+          "slug": "jon",
+          "role": "The visits",
+          "position": "02",
+          "summary": "Takes the books out to the rooms that have asked.",
+          "image": {
+            "path": "media/80/80ae170d6c6d8ccfa426c2c1e42f49ed093c098de59fd4d92d70911b9b8c0bee.svg",
+            "alt": "A drawn portrait of Jon Reeve."
+          },
+          "status": "published"
+        }
+      },
+      {
+        "id": "cora",
+        "values": {
+          "title": "Cora Lang",
+          "slug": "cora",
+          "role": "The news",
+          "position": "03",
+          "summary": "Writes what happened, when there is something to write.",
+          "image": {
+            "path": "media/44/448ed24192c5bae539fa52bce8524bd44c64686769e78d80c5bf382545b54a42.svg",
+            "alt": "A drawn portrait of Cora Lang."
+          },
+          "status": "published"
+        }
+      }
+    ]
+  }
+}
